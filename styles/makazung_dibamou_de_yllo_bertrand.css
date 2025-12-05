@@ -1,0 +1,9 @@
+
+article:nth-last-of-type(1) img, article:nth-last-of-type(3) img{
+    transition: 0.3s ease;
+}
+
+article:nth-last-of-type(1) img:hover, article:nth-last-of-type(3) img:hover{
+    transform: scale(1.2);
+}
+
