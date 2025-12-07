@@ -1,4 +1,21 @@
+/*
+    --------------------------------------------Table of content-------------------------------------------
+    1. images effects
+    2. Tables
+        2.1 Section styling
+        2.2 Typography
+    3. Video
+    4. Forms
+        4.1Section styling
+        4.2 Typography and margin fix
+    5. Responsive desing
+        5.1 Navigation vertical alignment at 600px
+        5.2 H2 heading ajustment based on video
+        5.3 Email input space stark vertically
+        5.4 Multicolumn layout stacks vertically at 525px
+*/
 
+/* 1. images effects */
 article:nth-last-of-type(1) img, article:nth-last-of-type(3) img{
     transition: 0.3s ease;
 }
@@ -7,19 +24,19 @@ article:nth-last-of-type(1) img:hover, article:nth-last-of-type(3) img:hover{
     transform: scale(1.2);
 }
 
+/* 2. Tables */
+
+/* 2.1 Section styling */
+
 table{
     margin: 0 auto;
     width: 85%;
     height: 200px;
 }
 
-video{
-    display: block;
-     width: 70vw;
-    margin: 20px auto;
-    padding: 4px;
-    border: 2px solid #000;
-    border-radius: 2%;
+tbody tr:last-of-type{
+    background-color:aqua;
+    border-top: 2px solid #000;
 }
 
 td, th{
@@ -28,20 +45,14 @@ td, th{
     vertical-align: middle;
 }
 
-td{
-    font-weight: 500;
-}
-
-tbody tr:last-of-type{
-    background-color:aqua;
-    border-top: 2px solid #000;
-}
-
 tbody tr:nth-of-type(2){
     border-bottom: 2px solid #000;
 }
-header nav+li{
 
+/* 2.2 Typography */
+
+td{
+    font-weight: 500;
 }
 
 th{
@@ -52,16 +63,26 @@ th{
     font-size: 150%;
 }
 
+/* 3. Video */
+
+video{
+    display: block;
+     width: 70vw;
+    margin: 20px auto;
+    padding: 4px;
+    border: 2px solid #000;
+    border-radius: 2%;
+}
+
+/* 4. Forms */
+
+/* 4.1Section styling */
+
 form {
   width: 80%;
   max-width: 600px;
   margin: 20px auto;
   padding: 20px;
-}
-
-form label {
-  margin-bottom: 10px;
-  font-size: 16px;
 }
 
 form input[type="radio"], label[for="membershipRegular"], label[for="membershipPlatinium"]{
@@ -76,11 +97,6 @@ form input[type="email"]{
   font-size: 16px;
 }
 
-form p {
-  margin-bottom: 10px;
-  font-size: 16px;
-}
-
 form input[type="radio"] {
   margin-right: 10px;
 }
@@ -89,7 +105,26 @@ form input[type="submit"]{
     display: block;
 }
 
+/* 4.2 Typography and margin fix */
+
+form label {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+form p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+
+
+/* 5. Responsive desing */
+
 @media (max-width: 600px) {
+
+    /* 5.1 Navigation vertical alignment at 600px */
+
     header ul{
         display: flex;
         flex-direction: column; 
@@ -102,9 +137,13 @@ form input[type="submit"]{
         width: 90%;
     }
 
+    /* 5.2 H2 heading ajustment based on video */
+
     h2{
         font-size: 6.7em;
     }
+
+    /* 5.3 Email input space stark vertically */
 
     form+label[for=""]{
         text-align: center;
@@ -113,6 +152,9 @@ form input[type="submit"]{
 }
 
 @media (max-width: 525px) {
+
+    /* 5.4 Multicolumn layout stacks vertically at 525px */
+
     aside{
         display: flex;
         flex-direction: column;
