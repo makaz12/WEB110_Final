@@ -15,7 +15,7 @@ table{
 
 video{
     display: block;
-     width: 70%;
+     width: 70vw;
     margin: 20px auto;
     padding: 4px;
     border: 2px solid #000;
@@ -39,6 +39,9 @@ tbody tr:last-of-type{
 
 tbody tr:nth-of-type(2){
     border-bottom: 2px solid #000;
+}
+header nav+li{
+
 }
 
 th{
@@ -84,4 +87,19 @@ form input[type="radio"] {
 
 form input[type="submit"]{
     display: block;
+}
+
+@media (max-width: 600px) {
+    header ul{
+        display: flex;
+        flex-direction: column; 
+        gap: 10px;
+        align-items: center;
+        
+    }
+
+    header li{
+        width: 90%;
+    }
+
 }
